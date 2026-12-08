@@ -8,14 +8,13 @@ desafortunado :c
 
 ## Estructura
 
-- `docs/` — Documento o documentos con notas sobre el tema
-- `src/` — Código fuente en python
-- `notebooks/` — Exploración interactiva con Jupyter
-- `meta/` — Boceto de propuesta, tareas por hacer, bitácora.
-
-quizasmente
-- `data/` — Datos y modelos 1D
-- `results/` — Figuras y tablas generadas
+- `docs/` — Documento principal del proyecto y material de consulta: conceptos, glosario y ecuaciones.
+- `Data/` — Modelos 1D de AxiSEM en formato `.bm`: `LayeredCore`, `SingleCore` y `ThickIce`.
+- `Fuentes/` — Bibliografía, artículos de Dapré e Irving y enlaces a repositorios y datos suplementarios.
+- `Figuras/` — Ilustraciones del proyecto, incluida la zona de aterrizaje propuesta y la deformación gravitacional.
+- `src/` — Scripts de Python para generar las figuras y realizar exploraciones relacionadas con la deformación gravitacional, la zona de aterrizaje y TauP.
+- `meta/` — Propuesta del proyecto y lista de tareas.
+- `requirements.txt` — Dependencias de Python para el entorno de trabajo.
 
 ## Instalación
 
