@@ -1,13 +1,12 @@
 # Dinámica de medios deformables, forzamiento por mareas y geofísica sísmica del interior de Encélado
 
-**Informe técnico-científico basado en los modelos sísmicos 1D, 2D y 3D**  
 **Referencias principales:** Dapré e Irving (2024, 2025)  
 **Asignatura:** Dinámica de Medios Deformables  
 **Fecha:** 23 de noviembre de 2026
 
 ## Resumen
 
-El presente informe ofrece una caracterización rigurosa e integrada de la estructura interna, el comportamiento reológico y la respuesta sísmica de la luna helada de Saturno, Encélado. Se combinan los principios fundamentales de la mecánica de medios continuos y deformables (ecuaciones de balance de Cauchy, reología viscoelástica, elasticidad lineal de Hooke y propagación de ondas) con los hallazgos recientes del modelado sísmico 1D, 2D y 3D publicado por Dapré e Irving (2024, 2025). Se analizan los mecanismos de disipación de marea provocados por la excentricidad orbital, la refracción y reflexión de ondas en la corteza de hielo y en el océano subsuperficial, la transmisión a través del núcleo poroso o serpentinizado y las implicaciones cinemáticas para la selección de sitios de aterrizaje de futuras misiones planetarias (*Orbilander*). El documento incluye la formulación matemática detallada y una sección bibliográfica.
+El presente documento ofrece una caracterización rigurosa e integrada de la estructura interna, el comportamiento reológico y la respuesta sísmica de la luna helada de Saturno, Encélado. Se combinan los principios fundamentales de la mecánica de medios continuos y deformables (ecuaciones de balance de Cauchy, reología viscoelástica, elasticidad lineal de Hooke y propagación de ondas) con los hallazgos recientes del modelado sísmico 1D, 2D y 3D publicado por Dapré e Irving (2024, 2025). Se analizan los mecanismos de disipación de marea provocados por la excentricidad orbital, la refracción y reflexión de ondas en la corteza de hielo y en el océano subsuperficial, la transmisión a través del núcleo poroso o serpentinizado y las implicaciones cinemáticas para la selección de sitios de aterrizaje de futuras misiones planetarias (*Orbilander*). El documento incluye la formulación matemática detallada y una sección bibliográfica.
 
 ## 1. Introducción y marco geofísico de Encélado
 

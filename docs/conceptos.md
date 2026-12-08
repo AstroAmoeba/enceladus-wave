@@ -21,7 +21,7 @@ Esta es una de las dicotomías metodológicas más importantes de los artículos
 **6. Función Fuente y Momento Sísmico**
 Los sismos no son ondas espontáneas; tienen un origen. Los autores modelan la fuente sísmica como un **monopolo** (\(M_{rr}\)) ubicado a ~5 km de profundidad, con un **momento sísmico** (\(M_0\)) de \(10^{13}\) Nm (equivalente a una magnitud \(M_w \sim 2.6\)) . Este es un concepto de la teoría de la fuente sísmica: cómo una fractura o explosión en el interior de un medio genera el campo de ondas que luego se propaga.
 
-### 🔗 Conexión Directa DMD
+###  Resumen
 
 | Concepto del Curso | Aplicación en los Artículos Dapré & Irving |
 | :--- | :--- |
@@ -31,7 +31,3 @@ Los sismos no son ondas espontáneas; tienen un origen. Los autores modelan la f
 | **Medios Porosos** | El artículo de 2024 modela el núcleo con **porosidad** variable (usando la ecuación de Wyllie para las velocidades), lo cual es un tema de medios porosos. |
 | **Termoelasticidad** | El perfil de temperatura en la capa de hielo (conductivo) se usa para calcular las velocidades sísmicas, ya que \(V\) depende de \(T\). |
 | **Esfuerzos y Deformaciones** | El forzamiento de marea de Saturno genera **esfuerzos tidales** que reactivan las fracturas (TSF), actuando como la fuente sísmica. |
-
-### 💡 Para tu Proyecto
-
-Tu enfoque en la **heterogeneidad de espesor y temperatura** encaja perfectamente con la narrativa de ambos artículos. El artículo de 2025 es tu referencia principal para justificar *por qué* la heterogeneidad 3D importa (los desfases de tiempo pueden ser malinterpretados como estructura del núcleo) . El artículo de 2024 te da las herramientas y la base de los modelos 1D (perfiles de velocidad, coeficientes de reflexión, tiempos de viaje) que puedes usar como punto de partida para tu análisis teórico .
