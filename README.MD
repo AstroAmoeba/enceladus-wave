@@ -12,7 +12,7 @@ desafortunado :c
 - `Data/` — Modelos 1D de AxiSEM en formato `.bm`: `LayeredCore`, `SingleCore` y `ThickIce`.
 - `Fuentes/` — Bibliografía, artículos de Dapré e Irving y enlaces a repositorios y datos suplementarios.
 - `Figuras/` — Ilustraciones del proyecto, incluida la zona de aterrizaje propuesta y la deformación gravitacional.
-- `src/` — Scripts de Python para generar figuras y explorar la deformación gravitacional, la zona de aterrizaje y TauP. `taup_encelado.py` incluye una plantilla demostrativa con `iasp91` (no es un modelo de Encélado)
+- `src/` — Scripts de Python para generar figuras y explorar la deformación gravitacional, la zona de aterrizaje y TauP. `taup.py` incluye una plantilla demostrativa con `iasp91` (no es un modelo de Encélado)
 - `meta/` — Propuesta del proyecto y lista de tareas.
 - `requirements.txt` — Dependencias de Python para el entorno de trabajo.
 
