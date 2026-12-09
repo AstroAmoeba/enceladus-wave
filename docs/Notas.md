@@ -38,9 +38,9 @@ $$
 \phi(r) = \phi_1 \exp(-c P(r)/P_c)
 $$
 
-Depende de la presión de cierre (\(P_c\)), densidad de grano (\(\rho_s\)), y coeficiente de profundidad \(c\) constante (dado por el material)
+Depende de la presión de cierre ($P_c$), densidad de grano ($\rho_s$), y coeficiente de profundidad $c$ constante (dado por el material)
 
-A su vez la presión de cierre (\(P_c\)) depende de la densidad aparente del material por encima del radio \(r\), la cual a su vez depende del perfil de porosidad y de la densidad de grano seleccionada.
+A su vez la presión de cierre ($P_c$) depende de la densidad aparente del material por encima del radio $r$, la cual a su vez depende del perfil de porosidad y de la densidad de grano seleccionada.
 
 
 
@@ -50,11 +50,9 @@ $$
 \frac{1}{V_P} = \frac{\phi}{V_f} + \frac{1 - \phi}{V_m}
 $$
 
-**\(V_P\) es la velocidad volumétrica de compresión
- \(V_f\) es la velocidad del fluido a compresión
- \(V_m\) es la velocidad de la matriz a compresión.**
+**$V_P$ es la velocidad volumétrica de compresión, $V_f$ es la velocidad del fluido a compresión y $V_m$ es la velocidad de la matriz a compresión.**
 
-Adoptamos valores de \(V_m\) de 6500 ms\(^{-1}\) y 7600 ms\(^{-1}\) en línea con una composición basada en anortita y olivino del núcleo, respectivamente
+Adoptamos valores de $V_m$ de $6500\,\mathrm{m\,s^{-1}}$ y $7600\,\mathrm{m\,s^{-1}}$, en línea con una composición basada en anortita y olivino del núcleo, respectivamente.
 
 ### Hielo
 
@@ -65,9 +63,9 @@ T(r, \theta, \phi) = T_s(\phi) + \frac{T_0 - T_s(\phi)}{1 - R_0(\theta, \phi)/R(
 $$
 
 
-Temperatura \(T(r, \theta, \phi)\) en un radio \(r\), longitud \(\theta\) y latitud \(\phi\) 
+Temperatura $T(r, \theta, \phi)$ en un radio $r$, longitud $\theta$ y latitud $\phi$.
 
-Temperatura basal \(T_0\) en el radio basal \(R_0(\theta, \phi)\) y la temperatura superficial \(T_s(\phi)\) en el radio máximo \(R(\theta, \phi)\).
+Temperatura basal $T_0$ en el radio basal $R_0(\theta, \phi)$ y la temperatura superficial $T_s(\phi)$ en el radio máximo $R(\theta, \phi)$.
 
 **Hay un gradiente de temperatura, lo cual afecta como las ondas viajan por el hielo, especialmente en el caso del hielo "caliente" este se comporta como un viscoelastico y atenua las ondas.**
 
@@ -95,7 +93,7 @@ PD. **Interpretación**: Los contornos de retardo de tiempo siguen directamente 
 
 c)desviación neta de tiempo de viaje entre el modelo 3D y el modelo 2D 
 
-PD. **Interpretación**: aísla el efecto exclusivo de las **heterogeneidades longitudinales**. Muestra que las variaciones asociadas a la longitud provocan desviaciones adicionales de entre **\-7 s y +4 s** respecto al patrón latitudinal promedio (2D). Demuestra que el modelo 2D captura la tendencia general, pero la estructura 3D añade pequeñas fluctuaciones locales en los tiempos de viaje
+PD. **Interpretación**: aísla el efecto exclusivo de las **heterogeneidades longitudinales**. Muestra que las variaciones asociadas a la longitud provocan desviaciones adicionales de entre **$-7\,\mathrm{s}$ y $+4\,\mathrm{s}$** respecto al patrón latitudinal promedio (2D). Demuestra que el modelo 2D captura la tendencia general, pero la estructura 3D añade pequeñas fluctuaciones locales en los tiempos de viaje.
 
 ### Cualidades y propiedades físicas de las ondas sísmicas
 
@@ -113,7 +111,7 @@ De esta manera logramos obtener una especie de "firma" o "huella digital" de cad
 
 Partiendo de los sismogramas sisnteticos, que podemos esperar si ponemos un sismografo real en encelado
 
-\(M_w\) en escala de **magnitud de momento**
+$M_w$ en escala de **magnitud de momento**
 
 * sismicidad regular
 
@@ -128,5 +126,4 @@ A partir del analisis de los sismogramas, y tomando en cuenta requerimientos par
 ## P-10 CONCLUSIONES
 
 Para concluir, destacar dos cosas:
-
 

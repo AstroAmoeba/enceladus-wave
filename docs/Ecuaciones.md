@@ -2,7 +2,7 @@
 
 Este documento reúne las ecuaciones utilizadas en la presentación del proyecto final de Dinámica de Medios Deformables (DMD).
 
-Las expresiones matemáticas se escriben en sintaxis LaTeX y se renderizan con KaTeX mediante la extensión [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced) para Visual Studio Code.
+Las expresiones matemáticas se escriben en LaTeX con delimitadores compatibles con GitHub Markdown. La extensión [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced) también puede mostrarlas en Visual Studio Code.
 
 ## Ecuaciones en diapositivas
 
@@ -14,18 +14,18 @@ T(r, \theta, \phi) = T_s(\phi) + \frac{T_0 - T_s(\phi)}{1 - R_0(\theta, \phi)/R(
 $$
 
 
-Temperatura \(T(r, \theta, \phi)\) en un radio \(r\), longitud \(\theta\) y latitud \(\phi\) para valores asumidos de la temperatura basal \(T_0\) en el radio basal \(R_0(\theta, \phi)\) y la temperatura superficial \(T_s(\phi)\) en el radio máximo \(R(\theta, \phi)\).
+Temperatura $T(r, \theta, \phi)$ en un radio $r$, longitud $\theta$ y latitud $\phi$ para valores asumidos de la temperatura basal $T_0$ en el radio basal $R_0(\theta, \phi)$ y la temperatura superficial $T_s(\phi)$ en el radio máximo $R(\theta, \phi)$.
 
 
 
 **notación:**
-*   \(r\): radio.
-*   \(\theta\): longitud.
-*   \(\phi\): latitud.
-*   \(T_0\): temperatura basal.
-*   \(R_0\): radio basal.
-*   \(T_s\): temperatura superficial.
-*   \(R\): radio máximo.
+*   $r$: radio.
+*   $\theta$: longitud.
+*   $\phi$: latitud.
+*   $T_0$: temperatura basal.
+*   $R_0$: radio basal.
+*   $T_s$: temperatura superficial.
+*   $R$: radio máximo.
 
 
 #### Porosidad superficial
@@ -35,7 +35,7 @@ $$
 \phi(r) = \phi_1 \exp(-c P(r)/P_c)
 $$
 
-**presión de cierre (\(P_c\)), porosidad superficial (\(\phi_1\)) y densidad de grano (\(\rho_s\))** El coeficiente de profundidad \(c\) es una constante (\(\sim 6.15\)) y \(P(r)\) depende de la densidad aparente del material por encima del radio \(r\), la cual a su vez depende del perfil de porosidad y de la densidad de grano seleccionada.
+**presión de cierre ($P_c$), porosidad superficial ($\phi_1$) y densidad de grano ($\rho_s$)** El coeficiente de profundidad $c$ es una constante ($\sim 6.15$) y $P(r)$ depende de la densidad aparente del material por encima del radio $r$, la cual a su vez depende del perfil de porosidad y de la densidad de grano seleccionada.
 
 #### Velocidades en el nucleo
 
@@ -43,8 +43,8 @@ $$
 \frac{1}{V_P} = \frac{\phi}{V_f} + \frac{1 - \phi}{V_m}
 $$
 
-**\(V_P\) es la velocidad volumétrica de compresión, \(V_f\) es la velocidad del fluido a compresión, y \(V_m\) es la velocidad de la matriz a compresión.**
-Adoptamos valores de \(V_m\) de 6500 ms\(^{-1}\) y 7600 ms\(^{-1}\) en línea con una composición basada en anortita y olivino del núcleo, respectivamente
+**$V_P$ es la velocidad volumétrica de compresión, $V_f$ es la velocidad del fluido a compresión, y $V_m$ es la velocidad de la matriz a compresión.**
+Adoptamos valores de $V_m$ de $6500\,\mathrm{m\,s^{-1}}$ y $7600\,\mathrm{m\,s^{-1}}$, en línea con una composición basada en anortita y olivino del núcleo, respectivamente.
 
 
 ## Cualidades y propiedades físicas de las ondas sísmicas
