@@ -25,10 +25,6 @@ En 2025 se introduce principalmente la variación del espesor del hielo en latit
 
 ## P-04 COMPOSICIÓN DEL NÚCLEO Y REOLOGÍA DEL HIELO 
 
-En los dos artículos estudiados se proponen modelos de Encélado de distintas dimensiones.
-
-En 2025 se introduce principalmente la variación del espesor del hielo en latitud y longitud de Encélado.
-
 ### Núcleo
 
 #### Porosidad superficial
